@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+
+/* - Yellow: hsl(47, 88%, 63%)
+
+- White: hsl(0, 0%, 100%)
+
+- Gray 500: hsl(0, 0%, 42%) */
+/* - Gray 950: hsl(0, 0%, 7%) */
+
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: hsl(47, 88%, 63%);
+  --gray: hsl(0, 0%, 42%);
+  --dark-gray: hsl(0, 0%, 7%);
+}
+
+body {
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100dvh;
+  font-family: "Figtree";
+}
+
+.card {
+  background-color: white;
+  width: 325px;
+  width: clamp(325px, 25vw, 380px);
+  min-height: 500px;
+  border-radius: 15px;
+  border: 1px solid var(--dark-gray);
+  box-shadow: 10px 10px 0 var(--dark-gray);
+  padding: 25px;
+  display: grid;
+  gap: 10px;
+}
+
+.image {
+  background-image: url("./assets/images/illustration-article.svg");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+}
+
+article {
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto;
+  gap: 15px;
+  padding-top: 10px;
+}
+h3 {
+  font-size: clamp(1.4rem, calc(2vw + 1px), 1.7rem);
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+h3:hover {
+  color: var(--bg-color);
+}
+.tag {
+  background-color: var(--bg-color);
+
+  padding: 2px 5px;
+  line-height: 1.5;
+  font-weight: 800;
+  width: 30%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-size: 0.9rem;
+  border-radius: 5px;
+}
+
+h5 {
+  font-weight: 400;
+}
+p {
+  font-size: 1rem;
+  color: var(--gray);
+  line-height: 1.5;
+}
+.author {
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+}
+.author h5 {
+  font-weight: 800;
+}
+
+img {
+  height: 35px;
+  aspect-ratio: 1/1;
+}
